@@ -1,0 +1,20 @@
+{
+  "next_id": 6,
+  "accounts": [
+    {
+      "id": 3,
+      "name": "Md",
+      "balance": 9520.0
+    },
+    {
+      "id": 4,
+      "name": "Alice",
+      "balance": 2000.0
+    },
+    {
+      "id": 5,
+      "name": "Hossain",
+      "balance": 500.0
+    }
+  ]
+}
